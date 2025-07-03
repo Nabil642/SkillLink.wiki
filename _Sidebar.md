@@ -17,7 +17,7 @@
   cursor: default;
   transition: all 0.3s ease-in-out;
 ">
-  <img src="https://via.placeholder.com/40" alt="SRS Icon" style="
+  <img src="Take_a_look_now.png" alt="SRS Icon" style="
     width: 40px;
     height: 40px;
     border-radius: 8px;
