@@ -1,1 +1,1 @@
-(https://github.com/Nabil642/SkillLink/blob/main/Resources/Coding%20Standards.pdf)
+[Coding Standards](https://github.com/Nabil642/SkillLink/blob/main/Resources/Coding%20Standards.pdf)
