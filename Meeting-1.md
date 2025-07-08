@@ -1,1 +1,1 @@
-Date/Location: 3-March-2022 at 10:00 PM in Zoom Meeting ID: 619 345 4023 Passcode: cse327
+Date/Location: 8-July-2025 at 7:30 PM in Discord 
