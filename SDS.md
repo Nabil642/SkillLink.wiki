@@ -132,7 +132,7 @@ Notification Service
 ### Assumptions:
 - Users have internet access and modern browsers  
 - APIs used will remain available  
-- Email services (e.g., Nodemailer, Firebase) will work reliably  
+- Email services (e.g. Nodemailer) will work reliably  
 
 ### Constraints:
 - MVC architecture is mandatory  
