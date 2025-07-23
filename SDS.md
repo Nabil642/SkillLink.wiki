@@ -79,7 +79,7 @@ Notification Service
   - `messageID`, `senderID`, `receiverID`, `text`, `timestamp`
 
 ### 5.2 ER Diagram
-![ER Diagram](https://chat.openai.com/c/sandbox:/mnt/data/ERD_SkillSharing.png)
+
 <img width="1439" height="642" alt="ERD_SkillSharing" src="https://github.com/user-attachments/assets/782256ee-362a-4873-b98b-30e2f9835b2a" />
 
 
