@@ -82,6 +82,11 @@ Notification Service
 
 <img width="1439" height="642" alt="ERD_SkillSharing" src="https://github.com/user-attachments/assets/782256ee-362a-4873-b98b-30e2f9835b2a" />
 
+### 5.3 use case Diagram 
+<img width="975" height="975" alt="image" src="https://github.com/user-attachments/assets/22bcd093-6899-4fde-949d-26f2625beff4" />
+
+
+
 
 ---
 
