@@ -9,7 +9,7 @@ Date/Location: 8-July-2025 at 7:30 PM in Discord
 * Overall decision about our how to build the project. Especially about the programming language and the framework.
 * How we will write the SRS as it is our first task.
 * Creating repository, Discord and Trello board workspace.
-* We discussed about doc tools
+* We discussed about doc tools.
 
 # General Items
 * We created a Trello board created for this project and team. Actions and other details will be posted there. Columns used need to be decided. Someone needs to create and invite other team members.
