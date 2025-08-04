@@ -1,4 +1,4 @@
-# 📄 Software Design Specification (SDS)
+#  Software Design Specification (SDS)
 
 ## 1. Introduction
 
