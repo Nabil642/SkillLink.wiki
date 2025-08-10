@@ -90,13 +90,13 @@ SkillLink is a web application enabling peer-to-peer skill sharing. Users can re
 *   User roles: Skill Sharer or Learner.
 *   Passwords hashed in database.
 
-#### FR2. Post and Manage Skills
+#### FR2. Add and Manage Skills
 *   Skill Sharers can:
     *   Add new skill listing with title, description, category, price, photo.
     *   Edit existing listings.
     *   Delete their listings.
 
-#### FR3. Search and Filter Skills
+#### FR3. Search and Browse Skills
 *   Learners can:
     *   Search by keyword.
     *   Filter by category, location (optional), rating.
