@@ -30,9 +30,9 @@ A full-stack web application built using MVC architecture. The application suppo
 ## 3. System Architecture
 
 ### 3.1 Architectural Pattern: MVC
-- **Model**: MongoDB schemas for users, skills, bookings, etc.  
-- **View**: React components rendering UI  
-- **Controller**: Express routes managing business logic and database communication
+- **Model**: MySql schemas for users, skills, bookings, etc.  
+- **View**: angular components rendering UI  
+- **Controller**: angular routes managing business logic and database communication
 
 ### 3.2 High-Level System Diagram
 
