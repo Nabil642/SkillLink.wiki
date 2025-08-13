@@ -57,8 +57,8 @@ SkillLink is a web application enabling peer-to-peer skill sharing. Users can re
 
 ### 2.3 Operating Environment
 *   **Web browser:** Chrome, Firefox, Safari, Edge.
-*   **Frontend:** React, Angular, Vue, or Laravel Blade.
-*   **Backend:** Node.js/Express, Laravel, or Django.
+*   **Frontend:** HTML,CSS,JavaScript.
+*   **Backend:** PHP.
 *   **Database:** MySQL, PostgreSQL, or MongoDB.
 *   **Hosting:** Heroku, Vercel, AWS, or local deployment.
 *   **Tools:** GitHub (version control, wiki), Trello (task tracking), Slack/Discord (team communication).
