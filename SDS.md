@@ -64,7 +64,7 @@ Notification Service
 ### 5.1 Key Collections and Fields (MongoDB)
 
 - **Users**  
-  - `userID`, `name`, `email`, `password`, `role`, `profilePhoto`, `bio`
+  - `userID`, `name`, `email`, `password`, `role`, 'location'
 
 - **Skills**  
   - `skillID`, `title`, `description`, `category`, `price`, `sharerID`, `image`
