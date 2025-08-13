@@ -53,7 +53,7 @@
 *   Use lowercase and hyphen-separated class names (kebab-case).
     *   Example: `.skill-card`, `.user-profile`
 
-## 4. Backend (If using Express/Node.js)
+## 4. Backend (If using PHP)
 *   Separate routes, controllers, services, and models.
 *   Use `.env` files for environment variables.
 *   Use consistent status codes and response formats.
