@@ -14,9 +14,9 @@ SkillLink is a web-based skill-sharing platform connecting learners with skill p
 - Project Evaluators (instructors/supervisors)
 
 ### 1.4 Technologies Used
-- **Frontend**: React.js  
-- **Backend**: Node.js with Express  
-- **Database**: MongoDB  
+- **Frontend**: html,Javascript 
+- **Backend**: php 
+- **Database**: mysql 
 - **Version Control**: Git (GitHub)  
 - **Design Tools**: Trello (task tracking)  
 
