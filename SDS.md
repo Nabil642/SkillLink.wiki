@@ -36,7 +36,7 @@ A full-stack web application built using MVC architecture. The application suppo
 
 ### 3.2 High-Level System Diagram
 
-Client (React) <--> Backend API (Express) <--> Database (MongoDB)
+Client (react) <--> Backend API (php) <--> Database (Mysql)
 |
 Auth Service (JWT)
 |
@@ -50,11 +50,11 @@ Notification Service
 | Component         | Description                                     | Technologies          |
 |------------------|-------------------------------------------------|-----------------------|
 | Auth Module       | Handles registration, login, and JWT-based auth | Node.js, bcrypt, JWT  |
-| Skill Module      | Create, update, delete skill listings            | MongoDB, Express      |
-| Search Module     | Search and filter skills                         | React, Express        |
-| Booking Module    | Booking requests (accept/decline)                | MongoDB               |
+| Skill Module      | Create, update, delete skill listings            | Mysql    |
+| Search Module     | Search and filter skills                         | angular       |
+| Booking Module    | Booking requests (accept/decline)                | mysql             |
 | Chat Module       | Post-booking messaging                           | Socket.io (optional)  |
-| Review System     | Learner reviews and ratings                      | MongoDB               |
+| Review System     | Learner reviews and ratings                      | Mysql             |
 | Notification Module | In-app or email notifications                  | Nodemailer/Firebase   |
 
 ---
