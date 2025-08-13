@@ -85,16 +85,18 @@ Notification Service
 ### 5.3 use case Diagram 
 ![00c23bbd-ba53-48a7-9b1c-f6507f8ccc38](https://github.com/user-attachments/assets/ac84e954-8ca6-4a95-b000-4796eea5f7e2)
 
-<img width="975" height="975" alt="image" src="https://github.com/user-attachments/assets/22bcd093-6899-4fde-949d-26f2625beff4" />
+
 
 ### 5.4 Class Diagram
-<img width="372" height="1350" alt="image" src="https://github.com/user-attachments/assets/de725f6f-7071-45cd-b7f7-03d4e5a6fcd2" />
+![download](https://github.com/user-attachments/assets/498b1c56-f24f-485a-b096-f79cc9ba8fbb)
+
 
 ### 5.5 Sequence Diagram
 <img width="1069" height="543" alt="image" src="https://github.com/user-attachments/assets/94cb4ac9-e0f5-49d7-8f4a-c551e2fa0aa5" />
 
 ### 5.6 Database Schema
-<img width="973" height="648" alt="image" src="https://github.com/user-attachments/assets/8fcebe4c-2eb0-4bc8-b3de-e51c9b259d08" />
+![download](https://github.com/user-attachments/assets/76c58bab-8d8f-4e38-94d6-e10c166bd494)
+
 
 
 ---
