@@ -114,7 +114,7 @@ SkillLink is a web application enabling peer-to-peer skill sharing. Users can re
 
 #### FR6. User Profile Page
 *   Public profile page for each user showing:
-    *   Profile info and photo.
+    *   Profile info.
     *   Listed skills.
     *   Average rating.
     *   Reviews.
