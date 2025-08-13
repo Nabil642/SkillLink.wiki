@@ -82,6 +82,86 @@ SkillLink is a web application enabling peer-to-peer skill sharing. Users can re
 
 ## 3. Requirements
 
+## 1) Register an Account
+**As a user**  
+I want to register an account  
+so that, I can post or learn skills.
+
+**Confirmation**
+- [ ] User must input first name, last name, **unique** email, password, and (optional) location, and accept Terms/Privacy.
+- [ ] If the email format is invalid or already used, the system shows a clear error message.
+- [ ] If the password is weak, the system shows password rules and prevents submission.
+- [ ] On success, the system creates the account, shows a success message, and redirects to the dashboard.
+
+---
+
+## 2) List a Skill
+**As a skill sharer**  
+I want to list my skills  
+so that, others can find and book me.
+
+**Confirmation**
+- [ ] User must input title, description, category, price/rate, and (optional) photo to create a listing.
+- [ ] User can edit, pause, or delete a listing at any time.
+- [ ] After publishing or editing, the listing appears in search/browse; after deletion, it no longer appears.
+- [ ] If required fields are missing/invalid (e.g., price not numeric), the system shows targeted error messages.
+
+---
+
+## 3) Search & Browse Skills
+**As a learner**  
+I want to search for skills  
+so that, I can find a suitable teacher.
+
+**Confirmation**
+- [ ] User can search by keyword and filter by category, (optional) location, and rating.
+- [ ] User can sort results by price (low→high/high→low), rating, or newest.
+- [ ] Results show title, category, price, rating, and photo; clicking opens full details and sharer profile.
+- [ ] If no results match, the system shows a friendly “No results” message with tips and a clear “Clear filters” option.
+
+---
+
+## 4) Book a Session
+**As a learner**  
+I want to book a session  
+so that, I can learn a skill.
+
+**Confirmation**
+- [ ] From a skill page, user must select date/time and add a short message to request a booking.
+- [ ] Booking is created with status **Pending** and the skill sharer is notified.
+- [ ] Sharer can **Accept**, **Decline**, or propose a new time; both parties receive status updates.
+- [ ] User can cancel a pending/confirmed booking; the status updates accordingly.
+- [ ] The system prevents double-booking overlapping confirmed timeslots.
+
+---
+
+## 5) Leave a Review
+**As a learner**  
+I want to leave a review  
+so that, I can share my learning experience.
+
+**Confirmation**
+- [ ] User can submit a 1–5 star rating with short text **only after** a session is marked Completed.
+- [ ] The review appears on the skill and the sharer’s profile with reviewer name and date.
+- [ ] User can edit or delete the review within a limited time window (e.g., 24 hours).
+- [ ] Inappropriate content is blocked/flagged; users can report a review for moderation.
+- [ ] Sharer can post a public response that appears under the review.
+
+---
+
+## 6) Profile Page
+
+**As a user**  
+I want a profile page  
+so that, I can showcase my skills and reviews.
+
+**Confirmation**
+- [ ] Profile shows name, bio/about, (optional) location, profile photo, contact/booking button, active skills, average rating, and recent reviews.
+- [ ] User can update name, email, and bio; email must remain unique or the system shows “Email already registered.”
+- [ ] If the user is a skill sharer without listings, the profile shows a prompt to create a listing.
+- [ ] Profile photo upload/change is supported and updates immediately.
+- [ ] Public profile hides private fields (e.g., email) unless the user chooses to share them.
+
 ### 3.1 Functional Requirements
 
 #### FR1. User Registration and Login
